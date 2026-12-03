@@ -281,6 +281,7 @@
  "js.announceRestart": "Reiniciado após um toque prolongado e intencional.",
  "js.loadFail": "Não foi possível carregar este idioma. Exibindo em inglês.",
  "nav.discuss": "Discussão",
+ "bar.back": "Voltar à CUSP42 Labs",
  "prov.assess.t": "Quem avalia a etapa",
  "prov.assess.x": "O CUSP42 Labs avalia a etapa com base em evidências publicadas, usando o <a href='https://cari.cusp42.com/'>Índice Civilizacional de Risco da IA (CARI)</a>, e explica publicamente cada avaliação. <a href='#comments'>Comentários e contestações são bem-vindos.</a>",
  "prov.assess.now": "Avaliação atual, 2 de dezembro de 2026: etapa 1, controle disputado.",

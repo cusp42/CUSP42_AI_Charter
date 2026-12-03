@@ -281,6 +281,7 @@
  "map.caption": "El artículo cero se aplica a través de dos libros simétricos. En cada uno, las leyes de <span class='never'>Nunca</span> son absolutas y solo pueden reforzarse, las de <span class='notwithout'>No sin</span> se endurecen cuando aumenta el peligro, y las de <span class='always'>Siempre</span> son deberes permanentes.",
  "map.hint": "Seleccione cualquier parte del mapa para ir a ella.",
  "nav.discuss": "Debate",
+ "bar.back": "Volver a CUSP42 Labs",
  "prov.assess.t": "Quién evalúa la etapa",
  "prov.assess.x": "CUSP42 Labs evalúa la etapa a partir de pruebas publicadas, con el <a href='https://cari.cusp42.com/'>Índice de Riesgo Civilizatorio de la IA (CARI)</a>, y explica públicamente cada evaluación. <a href='#comments'>Se agradecen comentarios y objeciones.</a>",
  "prov.assess.now": "Evaluación actual, 2 de diciembre de 2026: etapa 1, control disputado.",

@@ -1,5 +1,13 @@
 # Change log · The CUSP42 AI Charter
 
+## Draft 0.2 · page and translation fixes · 3 December 2026
+
+- **A clear way back to CUSP42 Labs** at the top of the page, in the sticky bar and in the footer.
+- **Japanese and Korean** corrections after a review of the translations:
+  - the interpretive rules are now 解釈原則 / 해석 원칙, so they are not confused with Asimov's three laws (三原則 / 3원칙);
+  - Korean: 면죄부 replaces 면허 for the "licence" that fictional machine tyrants claim, matching the Japanese 免罪符.
+- The laws are unchanged.
+
 ## Draft 0.2 · renamed · 3 December 2026
 
 - **New name.** *The CUSP42 Constitution* is now ***The CUSP42 AI Charter***. It is offered for anyone to adopt and binds no one until they do, which is what a charter is. The laws, their numbers and their content are unchanged.

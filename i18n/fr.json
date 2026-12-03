@@ -281,6 +281,7 @@
  "map.caption": "L'article zéro s'applique à travers deux livres symétriques. Dans chacun, les lois <span class='never'>Jamais</span> sont absolues et ne peuvent qu'être renforcées, les lois <span class='notwithout'>Pas sans</span> se resserrent quand le danger monte, et les lois <span class='always'>Toujours</span> sont des devoirs permanents.",
  "map.hint": "Sélectionnez une partie de la carte pour vous y rendre.",
  "nav.discuss": "Discussion",
+ "bar.back": "Retour à CUSP42 Labs",
  "prov.assess.t": "Qui évalue l'étape",
  "prov.assess.x": "CUSP42 Labs évalue l'étape à partir de preuves publiées, à l'aide de l'<a href='https://cari.cusp42.com/'>Indice de risque civilisationnel de l'IA (CARI)</a>, et explique publiquement chaque évaluation. <a href='#comments'>Commentaires et contestations bienvenus.</a>",
  "prov.assess.now": "Évaluation actuelle, 2 décembre 2026 : étape 1, contrôle contesté.",

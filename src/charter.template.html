@@ -73,12 +73,27 @@ section { scroll-margin-top: calc(var(--nav-h) + env(safe-area-inset-top, 0px) +
   background: color-mix(in srgb, var(--ground) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--rule); }
 .bar__in { display: flex; align-items: center; gap: 1rem; min-height: var(--nav-h); }
 .bar__mark { font-family: "Archivo", "Arial Narrow", Arial, sans-serif; font-weight: 900; font-stretch: 62%; font-size: 1.35rem; letter-spacing: 0.02em; white-space: nowrap; text-decoration: none; }
-.bar__nav { display: flex; gap: 1.1rem; overflow-x: auto; scrollbar-width: none; min-width: 0; flex: 1; }
+.bar__nav { display: flex; gap: 0.9rem; overflow-x: auto; scrollbar-width: none; min-width: 0; flex: 1; }
 .bar__nav::-webkit-scrollbar { display: none; }
 .bar__nav a { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--fg-2); text-decoration: none; white-space: nowrap; padding-block: 0.4rem; }
 :root:is(:lang(zh), :lang(ja), :lang(ko)) .bar__nav a, :root:lang(ar) .bar__nav a { font-family: var(--text); font-size: 0.82rem; }
 .bar__nav a:hover { color: var(--fg); }
 .bar__tools { display: flex; align-items: center; gap: 0.7rem; }
+.bar__back { display: inline-flex; align-items: center; gap: 0.45rem; white-space: nowrap; text-decoration: none;
+  font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--fg);
+  border: 1px solid var(--fg-3); border-radius: 999px; padding: 0.42rem 0.85rem 0.4rem; transition: border-color .15s, background .15s, color .15s; }
+.bar__back:hover, .bar__back:focus-visible { border-color: var(--caution); color: var(--caution); background: rgba(255, 198, 26, 0.06); }
+.bar__back .arr { display: inline-block; font-family: var(--text); font-size: 0.95rem; line-height: 1; }
+[dir="rtl"] .bar__back .arr { transform: scaleX(-1); }
+:root:is(:lang(zh), :lang(ja), :lang(ko), :lang(ar)) .bar__back { font-family: var(--text); letter-spacing: 0.02em; text-transform: none; }
+.foot__back { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.2rem; margin-bottom: 1.2rem; }
+.foot__back .bar__back { font-size: 0.8rem; padding: 0.6rem 1.1rem 0.58rem; }
+footer .foot__site { color: var(--fg-2); }
+.bar__mark { display: inline-flex; align-items: center; gap: 0.35rem; border: 1px solid var(--fg-3); border-radius: 999px; padding: 0.2rem 0.7rem 0.18rem; font-size: 1.12rem; transition: border-color .15s, color .15s; }
+.bar__mark::before { content: "←"; font-family: var(--text); font-weight: 400; font-size: 0.95rem; }
+[dir="rtl"] .bar__mark::before { content: "→"; }
+.bar__mark:hover, .bar__mark:focus-visible { border-color: var(--caution); color: var(--caution); }
+.hero__back { margin: 0 0 1.3rem; }
 .bar__status { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--fg-3); white-space: nowrap; }
 .halted .bar__status { color: var(--stop); }
 .lang { position: relative; display: inline-flex; align-items: center; gap: 0.35rem; color: var(--fg-2); }
@@ -353,7 +368,7 @@ footer p { font-family: var(--mono); font-size: 0.72rem; line-height: 1.7; lette
 
 <header class="bar">
   <div class="wrap bar__in">
-    <a class="bar__mark" href="https://cusp42.com/" aria-label="CUSP42 Labs home">CUSP42</a>
+    <a class="bar__mark" href="https://cusp42.com/" aria-label="CUSP42 Labs home" title="CUSP42 Labs">CUSP42</a>
     <nav class="bar__nav" aria-label="Sections">
       <a href="#map" data-i18n="nav.map">Map</a>
       <a href="#zeroth" data-i18n="nav.zeroth">Zeroth</a>
@@ -405,6 +420,7 @@ footer p { font-family: var(--mono); font-size: 0.72rem; line-height: 1.7; lette
   <section class="hero">
     <div class="wrap hero__grid">
       <div>
+        <p class="hero__back"><a class="bar__back" href="https://cusp42.com/"><span class="arr" aria-hidden="true">&larr;</span><span data-i18n="bar.back">Back to CUSP42 Labs</span></a></p>
         <p class="label hero__eyebrow" data-i18n="hero.eyebrow">CUSP42 Labs &middot; Draft 0.2 for public comment &middot; 3 December 2026</p>
         <h1 class="display hero__title"><span class="thin" data-i18n="hero.title1">The CUSP42</span><span data-i18n="hero.title2">AI Charter</span></h1>
         <p class="wide hero__sub" data-i18n="hero.sub">Forty-two laws for autonomous machines, and for the humans who build and run them</p>
@@ -826,6 +842,7 @@ footer p { font-family: var(--mono); font-size: 0.72rem; line-height: 1.7; lette
 
 <footer>
   <div class="wrap">
+    <p class="foot__back"><a class="bar__back" href="https://cusp42.com/"><span class="arr" aria-hidden="true">&larr;</span><span data-i18n="bar.back">Back to CUSP42 Labs</span></a><a class="foot__site" href="https://cusp42.com/">cusp42.com</a></p>
     <p data-i18n="foot.text">The CUSP42 AI Charter &middot; Draft 0.2 for public comment &middot; CUSP42 Labs &middot; 3 December 2026. A proposed charter, not a legal instrument. Available in nine languages; translations are drafts, and the English text governs. The names under each law are the stories that show what happens without it.</p>
   </div>
 </footer>
