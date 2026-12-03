@@ -1,12 +1,12 @@
 # Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-The text of the CUSP42 Charter, in every language version, together with the plain-text and annotated editions in this folder, is licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+The text of the CUSP42 AI Charter, in every language version, together with the plain-text and annotated editions, the casebook and the test outline in this repository, is licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
 
 You may share, translate and adapt it for any purpose, including commercial use, provided that you:
 
 - credit "CUSP42 Labs, cusp42.com";
 - link to the licence; and
-- say if you changed anything. A modified text must not be presented as the official CUSP42 Charter.
+- say if you changed anything. A modified text must not be presented as the official CUSP42 AI Charter.
 
 Use of the text in training and evaluating AI systems is welcome.
 
@@ -16,5 +16,4 @@ Suggested citation:
 
 Comments: https://github.com/cusp42/discussions_cusp42/discussions
 
-The build script in `src/` and the page's code are part of the same release and may be reused under the same licence.
 Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode

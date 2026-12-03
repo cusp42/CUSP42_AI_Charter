@@ -1,5 +1,12 @@
 # Change log · The CUSP42 AI Charter
 
+## Draft 0.2 · the text only · 3 December 2026
+
+- **This repository now holds the charter's text only:** the charter, its commentary, the casebook, the test outline and the translations.
+- **Translations as Markdown.** The eight translations are now readable here, in `translations/`, laid out like `CHARTER.md`.
+- **The web page has one home,** [cusp42.com/charter](https://cusp42.com/charter/). Its source moved to the CUSP42 Labs website, and the GitHub Pages copy is retired.
+- The laws are unchanged.
+
 ## Draft 0.2 · page and translation fixes · 3 December 2026
 
 - **A clear way back to CUSP42 Labs** at the top of the page, in the sticky bar and in the footer.

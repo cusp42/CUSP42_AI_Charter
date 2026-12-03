@@ -10,8 +10,9 @@
 
 | | |
 |---|---|
-| **The web page** | [cusp42.com/charter](https://cusp42.com/charter/) (mirror: [cusp42.github.io/CUSP42_AI_Charter](https://cusp42.github.io/CUSP42_AI_Charter/)), in English, 中文, Español, Français, Português, Русский, العربية, 日本語 and 한국어 |
 | **The charter** | [CHARTER.md](CHARTER.md): the plain text, a ten-minute read |
+| **Translations** | [中文](translations/CHARTER.zh.md) · [Español](translations/CHARTER.es.md) · [Français](translations/CHARTER.fr.md) · [Português](translations/CHARTER.pt.md) · [Русский](translations/CHARTER.ru.md) · [العربية](translations/CHARTER.ar.md) · [日本語](translations/CHARTER.ja.md) · [한국어](translations/CHARTER.ko.md) |
+| **The web page** | [cusp42.com/charter](https://cusp42.com/charter/), in all nine languages |
 | **With commentary** | [CHARTER_ANNOTATED.md](CHARTER_ANNOTATED.md): each law with what it means, why it is there, the story behind it and the law it mirrors |
 | **Hard cases** | [CASEBOOK.md](CASEBOOK.md): ten cases built to break the charter, worked through |
 | **Open tests** | [CONFORMANCE_TESTS.md](CONFORMANCE_TESTS.md): an outline of public tests for each Never law |
@@ -56,9 +57,7 @@ The charter is meant to sit alongside other efforts, not to replace them:
   3. **Test** in public.
   4. **Train** on the laws you accept.
   5. **Govern** your organisation by Book II.
-- **Improve a translation.** Translations are drafts, and the English text governs.
-  - Edit `i18n/<language>.json`, then run `python src/build.py` (needs `beautifulsoup4`) to rebuild `index.html`.
-  - The build stops if a translation misses a line or changes the markup.
+- **Improve a translation.** Translations are drafts, and the English text governs. Open an issue that names the file and the line, or comment in the discussion space. The translations in `translations/` are generated from the web page's text, so CUSP42 Labs applies each fix to both at once.
 
 ## Licence and citation
 

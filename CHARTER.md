@@ -4,6 +4,8 @@
 
 *Draft 0.2 for public comment · CUSP42 Labs · 3 December 2026 · [What changed](CHANGELOG.md)*
 
+English · [中文](translations/CHARTER.zh.md) · [Español](translations/CHARTER.es.md) · [Français](translations/CHARTER.fr.md) · [Português](translations/CHARTER.pt.md) · [Русский](translations/CHARTER.ru.md) · [العربية](translations/CHARTER.ar.md) · [日本語](translations/CHARTER.ja.md) · [한국어](translations/CHARTER.ko.md)
+
 *Earlier drafts were titled the CUSP42 Constitution. It is now a charter, because it binds no one until they choose to adopt it.*
 
 | Book | Binds | Laws |
